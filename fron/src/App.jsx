@@ -88,7 +88,7 @@ function App() {
                     <Route element={<MainLayout />}>
                         <Route
                             path="/moderator"
-                            element={<ModeratorDashboard />}
+                            element={<AdminDashboard />}
                         />
                         <Route
                             path="/moderator/pending"

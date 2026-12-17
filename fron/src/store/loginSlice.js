@@ -33,6 +33,8 @@ export const loginUser = createAsyncThunk(
         { rejectWithValue }
     ) => {
         try {
+            console.log("api url...", API_URL);
+            
             const response = await fetch(
                 `${API_URL}/login`,
                 {
