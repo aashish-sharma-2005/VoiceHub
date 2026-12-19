@@ -8,7 +8,7 @@ import {
     UserRound,
 } from "lucide-react";
 import { Link, useNavigate } from "react-router-dom";
-import "./Signup.css";
+import "./signup.css";
 
 function Signup() {
     const navigate = useNavigate();

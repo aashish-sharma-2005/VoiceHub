@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 import { getAdminDashboardData } from "../../services/dashboardServices";
-import "./AdminDashboard.css";
+import "./adminDashboard.css";
 
 const EMPTY_STATS = {
     totalUsers: 0,
