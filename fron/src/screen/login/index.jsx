@@ -10,7 +10,7 @@ import { Link, useNavigate } from "react-router-dom";
 import { useDispatch } from "react-redux";
 
 import "./login.css";
-import voicehubIllustration from "../../assets/images/voicehub-Illustration.png";
+import voicehubIllustration from "../../assets/images/voicehub-illustration.png";
 
 import { loginUser } from "../../store/loginSlice";
 

@@ -24,7 +24,7 @@ import {
     deleteManagedUser,
 } from "../../services/adminServices";
 
-import "./AdminPeoplePage.css";
+import "./adminPeoplePage.css";
 
 function AdminPeoplePage({ role }) {
     const isModeratorPage = role === "moderator";
